@@ -1,4 +1,4 @@
-# multilingual-value-classifier — runnable demo
+# llm-classification-pipeline-demo
 
 This is a working version of the pipeline described in the interview talking
 point: *"integrating an LLM API into a multilingual text classification
@@ -64,12 +64,31 @@ This reruns each text through 3 reworded system prompts and reports how many
 labels flip — a lightweight stand-in for the robustness testing referenced
 in the pipeline.
 
+## Data source
+
+`sample_data.csv` and `gold_standard.csv` use real, published psychometric
+survey items for the instrumental/relational/intrinsic value typology,
+drawn from Klain et al. (2017, *PLOS ONE*), See et al. (2020),
+Feucht et al. (2023), Tateishi et al. (2026), and the review by
+Pratson et al. (2023) on relational values (each item's specific source
+paper is recorded in the `source` column of `gold_standard.csv`). Using
+validated literature items instead of invented examples makes the gold
+standard more defensible if asked about it in interview.
+
+Note: the source material for this set is English-only, so this demo runs
+single-language rather than the tri-lingual (NL/DE/EN) setup used in the
+actual PhD project. The classifier logic itself is language-agnostic —
+swapping in Dutch/German items from the same literature (or your own PPGIS
+data) would work without code changes.
+
 ## Honest scope note
 
-This demo uses a tiny illustrative dataset (6 rows) so it's cheap and fast to
-run before an interview. The real PhD project ran this same logic over 739
-responses from 183 participants. If asked in interview, say so directly —
-the point of this demo is to prove the pipeline runs end-to-end, not to
+This demo uses a small dataset of real, published survey items (21 rows:
+7 instrumental, 8 relational, 6 intrinsic) so it's cheap and fast to run
+before an interview. The real PhD project ran this same logic over 739
+responses from 183 participants across three languages. If asked in
+interview, say so directly — the point of this demo is to prove the
+pipeline runs end-to-end using real published survey items, not to
 reproduce the full study.
 
 ## Turning this into the front-end/back-end MVP
