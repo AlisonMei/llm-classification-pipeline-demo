@@ -1,0 +1,22 @@
+text,language,gold_label,source
+"This green space can mitigate climate change.",en,instrumental,See et al. 2020
+"This green space can regulate local temperature.",en,instrumental,See et al. 2020
+"This green space is a good venue for recreational activity.",en,instrumental,See et al. 2020
+"Nature has a benefit because it regulates processes such as the climate, the breakdown of pollutants or the pollination of plants.",en,instrumental,Klain et al. 2017
+"Nature has a benefit in that it provides food, water, raw materials, etc. for humans.",en,instrumental,Klain et al. 2017
+"Nature has value because it is responsible for processes such as recycling of nutrients, soil formation or production of biomass.",en,instrumental,Klain et al. 2017
+"It is important to protect nature so we have clean air and water.",en,instrumental,Tateishi et al. 2026
+"This green space provides me with the opportunity to connect with people.",en,relational,See et al. 2020
+"This green space is important to who we are as a community, and to me as a person.",en,relational,See et al. 2020
+"Caring for this green space shows my care for other people, present and future.",en,relational,See et al. 2020
+"I have strong feelings about nature, and these views are part of who I am and how I live my life.",en,relational,Klain et al. 2017
+"Plants and animals, as part of the interdependent web of life, are like kin or family to me, so how we treat them matters.",en,relational,Klain et al. 2017
+"I often think of some wild places whose fate I care about and strive to protect, even though I may never see them myself.",en,relational,Klain et al. 2017
+"There are landscapes that say something about who we are as a community, a people.",en,relational,Klain et al. 2017
+"The rivers here are important to me, to who I am as a person.",en,relational,Espinoza-Cisneros 2020 via Pratson et al. 2023
+"This green space should be preserved for its natural value.",en,intrinsic,See et al. 2020
+"Even parts of nature that are of no use to humans have meaning.",en,intrinsic,Feucht et al. 2023
+"Nature has value regardless of whether man can derive any benefit from it.",en,intrinsic,Feucht et al. 2023
+"Regardless of man's evaluation, nature has meaning.",en,intrinsic,Feucht et al. 2023
+"Just by virtue of its existence, nature already has value.",en,intrinsic,Feucht et al. 2023
+"Nature has a religious, sacred or spiritual value to me.",en,intrinsic,Lliso et al. 2022 via Pratson et al. 2023
